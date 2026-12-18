@@ -37,7 +37,7 @@ click==8.3.0
     #   sphinx-external-toc
 comm==0.2.3
     # via ipykernel
-cryptography==46.0.2
+cryptography==51.0.1
     # via pyjwt
 debugpy==1.8.17
     # via ipykernel
